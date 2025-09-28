@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" type="text/css" href="museu.css" />
+
+    <link rel="stylesheet" type="text/css" href="normalize.css" />
+
+    <!--[if lt IE 9]>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js
+          "></script>
+    <![endif]-->
+
+    <title>museu nacional</title>
+  </head>
+  <body>
+    <div id="container">
+      <!--inicio do container-->
+
+      <header>
+        <div id="logo">
+          <h1><a href="">Museu Nacional</a></h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Exposições</a></li>
+            <li><a href="#">Pesquisa</a></li>
+            <li><a href="#">Acervo</a></li>
+            <li><a href="#">Vídeos</a></li>
+            <li><a href="#">Fotos</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <div id="principal">
+        <!-- inicio principal -->
+
+        <div id="conteudo">
+          <!-- inicio conteudo -->
+          <section id="capa">
+            <img src="img/museu.png" />
+          </section>
+
+          <section id="postagens">
+            <article id="video">
+              <h3>Videos: conheça o museu</h3>
+              <iframe
+                width="310"
+                height="170"
+                src="https://www.youtube.com/embed/RGUYb-hivrc"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </article>
+
+            <article id="mapa">
+              <h3>Mapa: encontre o lugar</h3>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.2063112591054!2d-43.2265289!3d-22.90576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997e58a085b7af%3A0x4d11e9a933d38ce3!2sMuseu%20Nacional%20-%20UFRJ!5e0!3m2!1spt-BR!2sbr!4v1684195286901!5m2!1spt-BR!2sbr"
+                width="310"
+                height="170"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </article>
+
+            <article id="exposicoes">
+              <h3>Exposições</h3>
+
+              <ul>
+                <li>
+                  <a href="#">Os assustadores insetos</a>
+                </li>
+                <li>
+                  <a href="#"
+                    >O crânio de Luiza,a mulher mais antiga do brasil</a
+                  >
+                </li>
+                <li>
+                  <a href="#">Preguiça gigante e tigre-dentes-de-sabre</a>
+                </li>
+                <li>
+                  <a href="#">Plantas do brasil Central</a>
+                </li>
+                <li>
+                  <a href="#">Teresa Cristina: A imperatriz Arqueóloga</a>
+                </li>
+                <li>
+                  <a href="#">Arte com dinossauros- Paleoarte</a>
+                </li>
+                <li>
+                  <a href="#"><strong>Veja todos (65)</strong></a>
+                </li>
+              </ul>
+            </article>
+
+            <article id="historia">
+              <h3>200 anos de historia</h3>
+
+              <p>
+                Lorem Ipsum is simply dummy text of the printing and typesetting
+                industry. Lorem Ipsum has been the industry's standard dummy
+                text ever since the 1500s, when an unknown printer took a galley
+                of type and scrambled it to make a type specimen book. It has
+                survived not only five centuries, but also the leap into
+                electronic typesetting, remaining essentially unchanged.
+              </p>
+              <a href=""><strong>leia mais</strong></a>
+            </article>
+          </section>
+        </div>
+        <!-- fim conteudo -->
+
+        <aside>
+          <!-- inicio aside -->
+          <section>
+            <img src="img/depoimento.png" />
+          </section>
+
+          <section id="visita">
+            <!-- inicio seção visita -->
+            <h4>Faça uma visita</h4>
+            <form>
+              <fieldset>
+                <legend id="legend">Selecione uma data</legend>
+
+                <label for="data">Data</label>
+
+                <input class="campo" type="text" id="data" value="dd/mm/aaaa" />
+
+                <label for="qtd">Qtd de pessoas</label>
+                <input
+                  class="campo"
+                  style="width: 30px"
+                  type="text"
+                  id="qtd"
+                  value="1"
+                />
+              </fieldset>
+
+              <input
+                class="botao"
+                type="button"
+                value="verificar disponibilidade"
+              />
+            </form>
+          </section>
+          <section id="galeria">
+            <h3>Galeria de Fotos</h3>
+            <a href="#">
+              <img src="img/imagem1.jpg" height="93" width="93" />
+            </a>
+            <a href="#">
+              <img src="img/imagem2.jpg" height="93" width="93" />
+            </a>
+            <a href="#">
+              <img src="img/imagem3.jpg" height="93" width="93" />
+            </a>
+            <a href="#">
+              <img src="img/imagem4.jpg" height="93" width="93" />
+            </a>
+          </section>
+          <!-- fim seção visita -->
+        </aside>
+        <!-- fim aside -->
+        <footer>
+          <p>
+            <a href="#">home</a>
+            <a href="#">Exposições</a>
+            <a href="#">Pesquisa</a>
+            <a href="#">Acervo</a>
+            <a href="#">Vídeos</a>
+            <a href="#">Fotos</a>
+            <a href="#">Contato</a>
+          </p>
+          <p>
+            2023 <a href="">Museu Nacional</a> - Todos os direitos reservados
+          </p>
+        </footer>
+      </div>
+      <!-- fim principal -->
+    </div>
+    <!--fim do container-->
+  </body>
+</html>
